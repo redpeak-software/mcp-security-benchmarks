@@ -1,0 +1,8 @@
+{
+  "synthetic": true,
+  "variant": "hardened",
+  "config": {
+    "name": "files",
+    "permissions": "read:docs/"
+  }
+}

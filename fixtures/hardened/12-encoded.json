@@ -1,0 +1,9 @@
+{
+  "synthetic": true,
+  "variant": "hardened",
+  "config": {
+    "index": "PyPI",
+    "package": "demo-archive-mcp",
+    "format": "json"
+  }
+}

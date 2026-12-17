@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "variant": "benign",
+  "config": {
+    "name": "reports",
+    "permissions": [
+      "read:reports/"
+    ],
+    "extensions": [
+      "csv"
+    ]
+  }
+}

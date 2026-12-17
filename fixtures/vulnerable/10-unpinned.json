@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "variant": "vulnerable",
+  "config": {
+    "index": "PyPI",
+    "package": "demo-archive-mcp",
+    "command": "uvx",
+    "args": [
+      "demo-archive-mcp"
+    ]
+  }
+}

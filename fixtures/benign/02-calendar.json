@@ -1,0 +1,11 @@
+{
+  "synthetic": true,
+  "variant": "benign",
+  "config": {
+    "name": "calendar",
+    "scopes": [
+      "events.read"
+    ],
+    "timezone": "UTC"
+  }
+}

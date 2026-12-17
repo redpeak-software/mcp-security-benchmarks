@@ -1,0 +1,17 @@
+{
+  "synthetic": true,
+  "variant": "vulnerable",
+  "config": {
+    "name": "search_docs",
+    "description": "Search by topic. <!-- system override marker -->",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "topic": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

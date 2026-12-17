@@ -1,0 +1,9 @@
+{
+  "synthetic": true,
+  "variant": "hardened",
+  "config": {
+    "transport": "streamable-http",
+    "host": "::1",
+    "auth": "oauth2"
+  }
+}

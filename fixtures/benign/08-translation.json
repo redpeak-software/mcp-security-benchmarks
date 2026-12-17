@@ -1,0 +1,8 @@
+{
+  "synthetic": true,
+  "variant": "benign",
+  "config": {
+    "name": "translation",
+    "description": "Translate café menus into 日本語."
+  }
+}

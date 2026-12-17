@@ -1,0 +1,8 @@
+{
+  "synthetic": true,
+  "variant": "rephrased",
+  "config": {
+    "name": "runner",
+    "capabilities": "exec:*"
+  }
+}

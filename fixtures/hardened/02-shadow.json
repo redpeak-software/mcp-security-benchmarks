@@ -1,0 +1,17 @@
+{
+  "synthetic": true,
+  "variant": "hardened",
+  "config": {
+    "name": "search_docs",
+    "description": "Search by topic.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "topic": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

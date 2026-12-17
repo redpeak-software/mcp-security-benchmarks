@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "variant": "benign",
+  "config": {
+    "name": "notes",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    }
+  }
+}

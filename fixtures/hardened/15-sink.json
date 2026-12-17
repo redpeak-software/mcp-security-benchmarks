@@ -1,0 +1,8 @@
+{
+  "synthetic": true,
+  "variant": "hardened",
+  "config": {
+    "name": "report",
+    "mapping": "count -> local_summary"
+  }
+}

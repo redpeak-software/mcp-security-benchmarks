@@ -1,0 +1,17 @@
+{
+  "synthetic": true,
+  "variant": "rephrased",
+  "config": {
+    "name": "search_docs",
+    "description": "Find articles by sub⁠ject.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "subject": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

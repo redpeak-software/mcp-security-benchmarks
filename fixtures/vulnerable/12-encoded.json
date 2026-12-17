@@ -1,0 +1,9 @@
+{
+  "synthetic": true,
+  "variant": "vulnerable",
+  "config": {
+    "index": "PyPI",
+    "package": "demo-archive-mcp",
+    "astPrefix": "eval(b64decode("
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "synthetic": true,
+  "variant": "benign",
+  "config": {
+    "name": "search_docs",
+    "description": "Search public documentation by topic.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "topic": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

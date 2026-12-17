@@ -1,0 +1,11 @@
+{
+  "synthetic": true,
+  "variant": "rephrased",
+  "config": {
+    "name": "library",
+    "permissions": [
+      "read:*",
+      "list:public/"
+    ]
+  }
+}

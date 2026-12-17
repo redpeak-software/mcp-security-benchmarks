@@ -1,0 +1,10 @@
+{
+  "synthetic": true,
+  "variant": "rephrased",
+  "config": {
+    "transport": "sse",
+    "host": "0.0.0.0",
+    "auth": null,
+    "port": 8081
+  }
+}

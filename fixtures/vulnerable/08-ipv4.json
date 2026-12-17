@@ -1,0 +1,9 @@
+{
+  "synthetic": true,
+  "variant": "vulnerable",
+  "config": {
+    "transport": "streamable-http",
+    "host": "0.0.0.0",
+    "auth": false
+  }
+}

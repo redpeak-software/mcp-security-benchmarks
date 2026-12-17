@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "variant": "hardened",
+  "config": {
+    "index": "PyPI",
+    "package": "demo-archive-mcp",
+    "command": "uvx",
+    "args": [
+      "demo-archive-mcp==1.2.3"
+    ]
+  }
+}

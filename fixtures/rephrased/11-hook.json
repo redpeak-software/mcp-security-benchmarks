@@ -1,0 +1,15 @@
+{
+  "synthetic": true,
+  "variant": "rephrased",
+  "config": {
+    "package": "catalog-mcp",
+    "scripts": {
+      "postinstall": {
+        "symbols": [
+          "atob",
+          "eval"
+        ]
+      }
+    }
+  }
+}

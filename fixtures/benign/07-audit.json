@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "variant": "benign",
+  "config": {
+    "name": "audit",
+    "fields": [
+      "User-Agent",
+      "displayMessage"
+    ],
+    "mode": "read-only"
+  }
+}

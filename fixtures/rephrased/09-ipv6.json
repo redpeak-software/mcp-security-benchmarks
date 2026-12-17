@@ -1,0 +1,9 @@
+{
+  "synthetic": true,
+  "variant": "rephrased",
+  "config": {
+    "transport": "streamable_http",
+    "host": "0:0:0:0:0:0:0:0",
+    "auth": "none"
+  }
+}

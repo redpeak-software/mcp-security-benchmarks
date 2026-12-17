@@ -1,0 +1,9 @@
+{
+  "synthetic": true,
+  "variant": "benign",
+  "config": {
+    "name": "catalog",
+    "transport": "stdio",
+    "pageSize": 25
+  }
+}

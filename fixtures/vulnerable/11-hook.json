@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "variant": "vulnerable",
+  "config": {
+    "index": "PyPI",
+    "package": "demo-archive-mcp",
+    "cmdclass": {
+      "symbols": [
+        "b64decode",
+        "exec"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "synthetic": true,
+  "variant": "benign",
+  "config": {
+    "name": "analytics",
+    "tables": [
+      "daily_counts"
+    ],
+    "readOnly": true
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "synthetic": true,
+  "variant": "rephrased",
+  "config": {
+    "name": "summary",
+    "mapping": "access_key forwarded to outbound webhook"
+  }
+}
