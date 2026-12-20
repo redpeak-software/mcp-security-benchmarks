@@ -87,7 +87,15 @@ Need automated security audits for your own MCP servers or `SKILL.md` files with
 - **Pre-Install Skill & MCP CI Gate:** [redpeak-software/canarycell-action](https://github.com/redpeak-software/canarycell-action)
 - **Coding-Agent Session Flight Recorder & CI Gate:** [redpeak-software/tracekeel-action](https://github.com/redpeak-software/tracekeel-action)
 - **Agent Skills CLI:** `npx skills add redpeak-software/skills`
+- **IDE Extension (Open VSX — VS Code / Cursor / Windsurf):** [CanaryCell MCP & Skill Security Linter](https://open-vsx.org/extension/redpeak-software/canarycell-mcp-security-linter)
+- **Python CLI & MCP Server (PyPI):** `pip install canarycell` ([pypi.org/project/canarycell](https://pypi.org/project/canarycell/)) · `pip install tracekeel` ([pypi.org/project/tracekeel](https://pypi.org/project/tracekeel/))
+- **Paid Offline Developer & Ops Tools (itch.io):** [redpeaksoftware.itch.io](https://redpeaksoftware.itch.io/) (`$15–$39` instant download)
 - **Publisher:** [Red Peak Software](https://redpeaksoftware.com/)
 
-See [security guidance](SECURITY.md), [legal notice](LEGAL-NOTICE.md)
-and the [MIT license](LICENSE).
+## License, Non-Affiliation & AS-IS Disclaimer
+
+See [security guidance](SECURITY.md), [legal notice](LEGAL-NOTICE.md), and the [MIT license](LICENSE) (© 2026 Red Peak Software LLC, Wyoming, USA).
+
+**Independent Publisher & Non-Affiliation:** Published by Red Peak Software LLC; not affiliated with, endorsed by, or sponsored by Anthropic PBC (Claude / Model Context Protocol), OpenAI, Cursor, Google, GitHub, Inc., or Apify Technologies s.r.o.
+
+**AS-IS Notice:** Benchmark fixtures and scanner outputs are synthetic security evaluation cases provided **AS IS** without warranty of any kind. Support: `support@redpeaksoftware.com`.
