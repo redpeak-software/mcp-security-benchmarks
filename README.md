@@ -76,5 +76,18 @@ schema consistency. Case 15 uses a simulated leak with no destination.
 The audit cases model a failure class and make no claim about a specific
 vendor release or vulnerability identifier.
 
+## Hosted API / Paid MCP Tool (Pay-Per-Audit)
+
+Need automated security audits for your own MCP servers or `SKILL.md` files without wiring up local scanners?
+
+- **[MCP Security Auditor on Apify Store](https://apify.com/redpeaksoftware/redpeak-mcp-security-auditor)** — `$0.10/audit` pay-per-audit hosted REST API and MCP tool.
+
+## Related Tools & Skills
+
+- **Pre-Install Skill & MCP CI Gate:** [redpeak-software/canarycell-action](https://github.com/redpeak-software/canarycell-action)
+- **Coding-Agent Session Flight Recorder & CI Gate:** [redpeak-software/tracekeel-action](https://github.com/redpeak-software/tracekeel-action)
+- **Agent Skills CLI:** `npx skills add redpeak-software/skills`
+- **Publisher:** [Red Peak Software](https://redpeaksoftware.com/)
+
 See [security guidance](SECURITY.md), [legal notice](LEGAL-NOTICE.md)
 and the [MIT license](LICENSE).
