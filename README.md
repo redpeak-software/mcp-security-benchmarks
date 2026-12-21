@@ -76,6 +76,18 @@ schema consistency. Case 15 uses a simulated leak with no destination.
 The audit cases model a failure class and make no claim about a specific
 vendor release or vulnerability identifier.
 
+## Scan Local `SKILL.md` Files for `LeaderboardCoup` (`canarycell==1.1.0`)
+
+Audit installed AI coding-agent skills (`.agents`, `.claude`, `.cursor`, `.codex`, `./skills`) offline for `SKL-001`–`SKL-004` (`LeaderboardCoup` hidden HTML exec directives, `*.surge.sh` droppers, EtherHiding RPC C2, and credential-stealer payloads):
+
+```sh
+pip install -U canarycell && canarycell scan-skills
+# or without installing globally:
+uvx canarycell scan-skills
+```
+
+Or paste any `mcp.json`, tool schema, or `SKILL.md` directly into the **100% local browser scanner** (zero upload, `connect-src 'none'`): **[redpeaksoftware.com/mcp-audit](https://redpeaksoftware.com/mcp-audit)** · [Read the LeaderboardCoup technical deep dive on DEV.to](https://dev.to/redpeaksoftware/leaderboardcoup-skillssh-why-registry-safe-badges-missed-5050-malicious-ai-skills-and-318).
+
 ## Hosted API / Paid MCP Tool (Pay-Per-Audit)
 
 Need automated security audits for your own MCP servers or `SKILL.md` files without wiring up local scanners?
@@ -84,11 +96,14 @@ Need automated security audits for your own MCP servers or `SKILL.md` files with
 
 ## Related Tools & Skills
 
-- **Pre-Install Skill & MCP CI Gate:** [redpeak-software/canarycell-action](https://github.com/redpeak-software/canarycell-action)
+- **Free Browser MCP & `SKILL.md` Scanner:** [redpeaksoftware.com/mcp-audit](https://redpeaksoftware.com/mcp-audit) (`connect-src 'none'`, `SKL-001`–`SKL-004`)
+- **Pre-Install Skill & MCP CI Gate (`v1.1.0`):** [redpeak-software/canarycell-action](https://github.com/redpeak-software/canarycell-action)
 - **Coding-Agent Session Flight Recorder & CI Gate:** [redpeak-software/tracekeel-action](https://github.com/redpeak-software/tracekeel-action)
+- **Model Weight Security Scanner (`604 MB/s` pure Go):** [redpeak-software/weightlock-go](https://github.com/redpeak-software/weightlock-go) ([`v1.0.0`](https://github.com/redpeak-software/weightlock-go/releases/tag/v1.0.0))
+- **SQL & dbt FinOps Gate (Live Team Plan):** [QueryTroll Founding Team (`$199/mo` via Paddle)](https://querytroll.com/pricing) · [Free MIT GitHub Action](https://github.com/marketplace/actions/querytroll-sql-cost-gate)
 - **Agent Skills CLI:** `npx skills add redpeak-software/skills`
-- **IDE Extension (Open VSX — VS Code / Cursor / Windsurf):** [CanaryCell MCP & Skill Security Linter](https://open-vsx.org/extension/redpeak-software/canarycell-mcp-security-linter)
-- **Python CLI & MCP Server (PyPI):** `pip install canarycell` ([pypi.org/project/canarycell](https://pypi.org/project/canarycell/)) · `pip install tracekeel` ([pypi.org/project/tracekeel](https://pypi.org/project/tracekeel/))
+- **IDE Extension (VS Code / Cursor / Windsurf):** [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=redpeak-software.canarycell-mcp-security-linter) · [Open VSX (`v1.1.0`)](https://open-vsx.org/extension/redpeak-software/canarycell-mcp-security-linter)
+- **Python CLI & MCP Server (PyPI):** `pip install -U canarycell` ([pypi.org/project/canarycell](https://pypi.org/project/canarycell/)) · `pip install tracekeel` ([pypi.org/project/tracekeel](https://pypi.org/project/tracekeel/))
 - **Paid Offline Developer & Ops Tools (itch.io):** [redpeaksoftware.itch.io](https://redpeaksoftware.itch.io/) (`$15–$39` instant download)
 - **Publisher:** [Red Peak Software](https://redpeaksoftware.com/)
 
